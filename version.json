@@ -1,10 +1,10 @@
 {
   "appId": "com.apkmodstudio.gemena.v286",
   "appName": "IA GEMENA",
-  "versionName": "2.8.29",
-  "versionCode": 65,
+  "versionName": "2.8.30",
+  "versionCode": 66,
   "apkUrl": "https://github.com/inszappltda-sketch/GEMINA/releases/latest/download/IA-GEMENA.apk",
-  "sha256": "8cf7bf56185722a11875c4b0f8ac7fa6db2e4da9c8bb17d3dc83dbb39e00fbae",
+  "sha256": "e075933a3db1dce09d2457b880951eda0879da97ff967cb1f117ee8803869b45",
   "mandatory": false,
-  "changelog": "Adicionada verificação e download de atualizações pelo GitHub."
+  "changelog": "Nova logo IA GEMENA, animações de entrada e brilho na interface, além de melhorias visuais na tela inicial."
 }
