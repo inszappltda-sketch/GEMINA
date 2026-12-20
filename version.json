@@ -1,11 +1,11 @@
 {
   "appId": "com.apkmodstudio.gemena.v286",
   "appName": "IA GEMENA",
-  "versionName": "2.8.44",
-  "versionCode": 80,
+  "versionName": "2.8.45",
+  "versionCode": 81,
   "apkUrl": "https://github.com/inszappltda-sketch/GEMINA/releases/latest/download/IA-GEMENA.apk",
-  "sha256": "c60925dfe1ee47d74cda7f3a6f1d5a15e291c34855c67ef90125776488c17eb9",
+  "sha256": "96ba71b645699d9a105363b82380019bee2a6e540792940ab5b567bd132fa32c",
   "mandatory": false,
-  "changelog": "Reformulação visual moderna e futurista do chat, botões de voz, envio e configurações. Robózinho removido e assinatura original preservada.",
+  "changelog": "Tela de atualização obrigatória com bloqueio seguro; se o GitHub estiver indisponível, o app continua funcionando.",
   "downloadUrl": "https://github.com/inszappltda-sketch/GEMINA/releases/latest/download/IA-GEMENA.apk"
 }
