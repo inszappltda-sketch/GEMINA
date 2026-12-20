@@ -3,9 +3,9 @@
   "appName": "IA GEMENA",
   "versionName": "2.8.54",
   "versionCode": 90,
-  "apkUrl": "https://github.com/inszappltda-sketch/GEMINA/releases/latest/download/IA-GEMENA-2.8.54.apk",
+  "apkUrl": "https://github.com/inszappltda-sketch/GEMINA/releases/latest/download/IA-GEMENA.apk",
   "sha256": "c824efbf8d8ccf60d458bc99d66e7526b89c25a0e10ea7a7fad3afc355c4ed84",
   "mandatory": false,
   "changelog": "Histórico real de versões e consulta/download manual de atualizações nas Configurações. Correção de CSP e rótulo antigo. Nova tentativa em falhas temporárias de análise de imagem/PDF e OCR.",
-  "downloadUrl": "https://github.com/inszappltda-sketch/GEMINA/releases/latest/download/IA-GEMENA-2.8.54.apk"
+  "downloadUrl": "https://github.com/inszappltda-sketch/GEMINA/releases/latest/download/IA-GEMENA.apk"
 }
