@@ -1,11 +1,11 @@
 {
   "appId": "com.apkmodstudio.gemena.v286",
   "appName": "IA GEMENA",
-  "versionName": "2.8.49",
-  "versionCode": 85,
+  "versionName": "2.8.50",
+  "versionCode": 86,
   "apkUrl": "https://github.com/inszappltda-sketch/GEMINA/releases/latest/download/IA-GEMENA.apk",
-  "sha256": "270ec7f9cd1499aaf18389aac32d5a273e1d5efda409025ddf303b88607e84a1",
+  "sha256": "506351a4108e2967aca0ad62cc52a3588d859178e860f516f814a5fb5b625733",
   "mandatory": false,
-  "changelog": "Corrigido o loop de atualização: a verificação não roda automaticamente, a mensagem some quando já está atualizado e o botão não dispara downloads repetidos.",
+  "changelog": "Corrigido o travamento do botão: o APK agora é entregue diretamente ao DownloadManager do Android, sem navegação presa na WebView.",
   "downloadUrl": "https://github.com/inszappltda-sketch/GEMINA/releases/latest/download/IA-GEMENA.apk"
 }
